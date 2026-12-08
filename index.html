@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Art-Project — демонстрационная концепция архитектурного сайта от FORMA. Дома и интерьеры с характером.">
 <title>Art-Project — концепция FORMA</title>
-<link rel="stylesheet" href="dark.css?v=7">
+<link rel="stylesheet" href="dark.css?v=8">
 <script>
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches && (!location.hash || location.hash === '#home')) {
   document.documentElement.classList.add('intro-pending');
@@ -55,6 +55,6 @@ document.querySelector('.dialog-close').addEventListener('click',()=>dialog.clos
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-reveal');const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.fade-in').forEach(e=>obs.observe(e))}
 </script>
-<script src="intro.js?v=7"></script>
+<script src="intro.js?v=8"></script>
 </body>
 </html>
