@@ -17,7 +17,11 @@
     }
     if (document.hidden) { pending = true; return; }
     pending = false;
+    const scrollRestoration = history.scrollRestoration;
+    history.scrollRestoration = 'manual';
     window.scrollTo({top:0, behavior:'instant'});
+    const target = logo.getBoundingClientRect();
+    const targetColor = getComputedStyle(brand).color;
     const veil = document.createElement('div');
     veil.className = 'intro-veil';
     veil.setAttribute('aria-hidden','true');
@@ -32,17 +36,19 @@
 
     const bounds = flying.getBoundingClientRect();
     const initialScale = Math.min(4.5, (innerWidth - 96) / bounds.width);
-    // The centered word grows beyond every edge, rather than flying into the header.
-    const finalScale = Math.max(innerWidth / bounds.width, innerHeight / bounds.height) * 5;
-    const centered = scale => `translate(-50%, -50%) scale(${scale})`;
-    const zoom = flying.animate([
-      {transform:centered(initialScale), opacity:1, offset:0},
-      {transform:centered(initialScale * 1.025), opacity:1, offset:.35, easing:'cubic-bezier(.68,.02,.4,1)'},
-      {transform:centered(finalScale), opacity:1, offset:.94},
-      {transform:centered(finalScale * 1.06), opacity:0, offset:1}
+    // Land precisely on the header logo, then hand over without a second logo flashing.
+    const centered = `translate(${(veil.clientWidth - bounds.width) / 2}px, ${(innerHeight - bounds.height) / 2}px) scale(${initialScale})`;
+    const landed = `translate(${target.left}px, ${target.top}px) scale(1)`;
+    const flight = flying.animate([
+      {transform:centered, color:'#e7dfce', offset:0},
+      {transform:centered, color:'#e7dfce', offset:.30, easing:'cubic-bezier(.65,0,.2,1)'},
+      {transform:landed, color:'#e7dfce', offset:.76},
+      {transform:landed, color:targetColor, offset:1}
     ], {duration:totalDuration, fill:'both'});
     const curtain = veil.animate([
-      {opacity:1, offset:0}, {opacity:1, offset:.78}, {opacity:0, offset:1}
+      {backgroundColor:'#080909', offset:0},
+      {backgroundColor:'#080909', offset:.76},
+      {backgroundColor:'rgba(8,9,9,0)', offset:1}
     ], {duration:totalDuration, fill:'both'});
     let done = false;
     let revealTimer;
@@ -53,20 +59,24 @@
       clearTimeout(revealTimer);
       clearTimeout(failSafe);
       root.classList.remove('intro-pending','intro-running','intro-reveal');
+      window.scrollTo({top:0, behavior:'instant'});
+      history.scrollRestoration = scrollRestoration;
       sections.forEach(section => { section.inert = false; });
       veil.remove();
-      zoom.cancel();
+      flight.cancel();
       curtain.cancel();
       window.removeEventListener('keydown', onKey);
+      window.removeEventListener('resize', finish);
       reduce.removeEventListener('change', finish);
       stop = null;
     }
     function onKey(event) { if (event.key === 'Escape') finish(); }
     stop = finish;
-    revealTimer = setTimeout(() => root.classList.add('intro-reveal'), 2200);
+    revealTimer = setTimeout(() => root.classList.add('intro-reveal'), 2128);
     failSafe = setTimeout(finish, 5500);
-    zoom.finished.then(finish).catch(finish);
+    flight.finished.then(finish).catch(finish);
     window.addEventListener('keydown', onKey);
+    window.addEventListener('resize', finish, {once:true});
     reduce.addEventListener('change', finish, {once:true});
   }
   brand.addEventListener('click', event => {
