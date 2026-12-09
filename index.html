@@ -1,60 +1,55 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="Art-Project — демонстрационная концепция архитектурного сайта от FORMA. Дома и интерьеры с характером.">
+<meta name="theme-color" content="#080909">
 <title>Art-Project — концепция FORMA</title>
-<link rel="stylesheet" href="dark.css?v=8">
-<script>
-if (!matchMedia('(prefers-reduced-motion: reduce)').matches && (!location.hash || location.hash === '#home')) {
-  document.documentElement.classList.add('intro-pending');
-  setTimeout(() => document.documentElement.classList.remove('intro-pending'), 6500);
-}
-</script>
-</head>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="cormorant-regular-cyrillic-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="manrope-regular-cyrillic-5.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="dark.css?v=9">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&(!location.hash||location.hash==='#home')){document.documentElement.classList.add('intro-pending');setTimeout(()=>document.documentElement.classList.remove('intro-pending'),3500)}</script>
+<noscript><style>@media(max-width:700px){header{flex-wrap:wrap}.menu-button{display:none}nav{display:flex;position:static;flex-basis:100%;padding:12px 0;background:none;flex-direction:row;flex-wrap:wrap;gap:14px;border:0}nav a{font-size:13px;padding:4px 0}.hero{padding-top:210px}}</style></noscript></head>
 <body>
 <a class="skip-link" href="#projects">Перейти к проектам</a>
 <header>
- <a href="#home" class="brand" aria-label="Art-Project — главная"><strong><span class="brand-word">ART</span><span class="brand-project">PROJECT</span></strong></a>
- <button class="menu-button" id="menuButton" aria-controls="navigation" aria-expanded="false">Меню<span aria-hidden="true"></span></button>
- <nav id="navigation" aria-label="Основное меню"><a href="#projects">Проекты</a><a href="#approach">Подход</a><a class="nav-contact" href="#contact" data-contact>Обсудить проект</a></nav>
+<a href="#home" class="brand" aria-label="Art-Project — главная"><strong><span class="brand-word">ART</span><span class="brand-project">PROJECT</span></strong></a>
+<span class="header-location">Архитектурная студия<br>Санкт-Петербург</span>
+<button class="menu-button" id="menuButton" aria-controls="navigation" aria-expanded="false">Меню<span aria-hidden="true"></span></button>
+<nav id="navigation" aria-label="Основное меню"><a href="#projects">Проекты</a><a href="#approach">Студия</a><a href="#contact">Обсудить проект</a></nav>
 </header>
 <main>
- <section class="hero" id="home" aria-labelledby="heroTitle">
-  <div class="hero-art" aria-hidden="true"><div class="blueprint"></div></div>
-  <div class="hero-copy">
-   <p class="eyebrow reveal-intro">Архитектура и дизайн интерьеров</p>
-   <h1 class="reveal-intro" id="heroTitle"><span>Дома и интерьеры.</span><em>С характером.</em></h1>
-   <p class="intro reveal-intro">Проектируем дома, частные и общественные интерьеры. От первого замысла до авторского надзора.</p>
-   <div class="actions reveal-intro"><a class="primary" href="#projects"><span>Смотреть проекты</span></a><a class="secondary" href="#contact" data-contact>Обсудить проект</a></div>
-   <p class="location reveal-intro">Art-Project <span aria-hidden="true">/</span> Санкт-Петербург</p>
-  </div>
-  <div class="hero-caption reveal-intro" aria-hidden="true">Идея приобретает форму.</div>
- </section>
- <section class="projects" id="projects" aria-labelledby="projectsTitle">
-  <div class="section-top fade-in"><div><p class="eyebrow">Избранные работы</p><h2 id="projectsTitle">Пространства для жизни.</h2></div><p>Свет, пропорции и детали,<br>которые складываются в целое.</p></div>
-  <div class="project-grid">
-   <a class="project-card fade-in" href="https://art-project.studio/" target="_blank" rel="noopener" aria-label="Интерьер с классическими деталями — открыть сайт Art-Project"><figure><div class="project-picture"><img src="project-a.jpg" alt="Светлая гостиная с классической мебелью и люстрами" width="837" height="1046" loading="lazy"></div><figcaption><span>Интерьер с классическими деталями</span><small>Art-Project</small></figcaption></figure></a>
-   <a class="project-card fade-in" href="https://art-project.studio/" target="_blank" rel="noopener" aria-label="Светлый интерьер — открыть сайт Art-Project"><figure><div class="project-picture"><img src="project-b.webp" alt="Светлый интерьер с лаконичной мебелью" width="612" height="612" loading="lazy"></div><figcaption><span>Светлый интерьер</span><small>Art-Project</small></figcaption></figure></a>
-  </div>
-  <p class="portfolio-note">Фрагменты портфолио Art-Project. Нажмите на работу, чтобы перейти на действующий сайт студии.</p>
- </section>
- <section class="approach" id="approach" aria-labelledby="approachTitle"><div class="fade-in"><p class="eyebrow">Подход</p><h2 id="approachTitle">От общей идеи —<br><em>к каждой детали.</em></h2></div><div class="approach-copy fade-in"><p>Индивидуальное жильё, частные и общественные интерьеры. Проектирование, декорирование и комплектация, авторский надзор.</p><a class="secondary" href="#contact" data-contact>Начать с вашей задачи</a></div></section>
+<section class="hero" id="home" aria-labelledby="heroTitle">
+<div class="hero-art" aria-hidden="true"><div class="blueprint"></div><div class="drawing-light"></div><svg class="drawing-guides" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice"><path pathLength="1" d="M660 740V180H1100 M625 210H1140 M1050 80V710 M610 680H1170"/><circle cx="1050" cy="210" r="9"/></svg></div>
+<div class="hero-copy">
+<p class="eyebrow reveal-intro">Архитектура. Интерьеры. Детали.</p>
+<h1 class="reveal-intro" id="heroTitle"><span>Дома и интерьеры.</span><em>С характером.</em></h1>
+<p class="intro reveal-intro">От первого замысла до авторского надзора.<br class="desktop-break"> Создаём пространство, в котором хочется жить.</p>
+<div class="actions reveal-intro"><a class="primary" href="#projects"><span>Смотреть проекты</span><i aria-hidden="true"></i></a><a class="text-link" href="#contact">Обсудить проект</a></div>
+</div>
+<div class="hero-bottom reveal-intro"><span>Частные дома · Жилые и общественные интерьеры</span><a href="#projects" class="scroll-link">Листайте к проектам<span aria-hidden="true"></span></a></div>
+</section>
+<section class="projects section-pad" id="projects" aria-labelledby="projectsTitle">
+<div class="section-top" data-reveal><div><p class="eyebrow"><span class="section-index">01</span> Избранные работы</p><h2 id="projectsTitle">Разные пространства.<br><em>Один внимательный взгляд.</em></h2></div><p class="section-aside">От городской квартиры<br>до загородного дома.<br>От общего — к личному.</p></div>
+<div class="project-grid">
+<a class="project-card" href="https://art-project.studio/projects/deluxe" target="_blank" rel="noopener" aria-label="De Luxe на Крестовском — проект на сайте студии, новая вкладка"><figure><div class="project-picture" data-image-reveal><img src="project-deluxe.webp" alt="Кухня и столовая: тёмный мрамор, деревянные панели и подвесные светильники" width="1252" height="955" loading="lazy" decoding="async"><span class="project-open">Посмотреть проект</span></div><figcaption data-reveal><div><small>01 / Частный интерьер</small><h3>De Luxe на Крестовском</h3></div><span class="project-mark" aria-hidden="true">+</span></figcaption></figure></a>
+<a class="project-card" href="https://art-project.studio/projects/kv-v-gk-red-side-msk" target="_blank" rel="noopener" aria-label="Red Side, Москва — проект на сайте студии, новая вкладка"><figure><div class="project-picture" data-image-reveal><img src="project-redside.webp" alt="Светлая гостиная Red Side в сдержанной природной гамме" width="1243" height="639" loading="lazy" decoding="async"><span class="project-open">Посмотреть проект</span></div><figcaption data-reveal><div><small>02 / Квартира · Москва</small><h3>Red Side</h3></div><span class="project-mark" aria-hidden="true">+</span></figcaption></figure></a>
+<a class="project-card" href="https://art-project.studio/projects/pavlovsk" target="_blank" rel="noopener" aria-label="Дом в Павловске — проект на сайте студии, новая вкладка"><figure><div class="project-picture" data-image-reveal><img src="project-pavlovsk.webp" alt="Гостиная загородного дома с панорамными окнами, мягкой мебелью и каменной стеной" width="1544" height="977" loading="lazy" decoding="async"><span class="project-open">Посмотреть проект</span></div><figcaption data-reveal><div><small>03 / Загородный дом</small><h3>Дом в Павловске</h3></div><span class="project-mark" aria-hidden="true">+</span></figcaption></figure></a>
+<a class="project-card" href="https://art-project.studio/projects/chocolate-atelie-birds" target="_blank" rel="noopener" aria-label="Шоколадное ателье Птицы — проект на сайте студии, новая вкладка"><figure><div class="project-picture" data-image-reveal><img src="project-birds.webp" alt="Интерьер шоколадного ателье «Птицы»" width="1242" height="925" loading="lazy" decoding="async"><span class="project-open">Посмотреть проект</span></div><figcaption data-reveal><div><small>04 / Общественный интерьер</small><h3>Шоколадное ателье «Птицы»</h3></div><span class="project-mark" aria-hidden="true">+</span></figcaption></figure></a>
+</div>
+<div class="portfolio-end" data-reveal><p>Каждый проект открывается на действующем сайте Art-Project.</p><a class="text-link" href="https://art-project.studio/projects" target="_blank" rel="noopener">Всё портфолио студии</a></div>
+</section>
+<section class="approach section-pad" id="approach" aria-labelledby="approachTitle">
+<div class="studio-top" data-reveal><p class="eyebrow"><span class="section-index">02</span> Студия и подход</p><p class="studio-credit">Павел Попов<br><span>Руководитель студии</span></p></div>
+<div class="studio-grid"><div data-reveal><h2 id="approachTitle">Архитектура целого.<br><em>Внимание к деталям.</em></h2><p class="studio-intro">За каждой работой Art-Project — собственная задача, характер места и люди, для которых оно создаётся.</p><div class="experience"><strong>200<span>+</span></strong><p>созданных проектов:<br>от частных пространств<br>до общественных интерьеров.</p></div><a class="text-link" href="https://art-project.studio/about/popov-pavel" target="_blank" rel="noopener">О Павле Попове</a></div>
+<div class="services" data-reveal><p class="services-caption">От идеи до воплощения</p><details open><summary><span>01</span> Архитектура и планировка<i aria-hidden="true"></i></summary><p>Проектирование индивидуальных домов, жилых и общественных интерьеров. Работа с пространством начинается с планировочного решения.</p></details><details><summary><span>02</span> Материалы и предметы<i aria-hidden="true"></i></summary><p>Декорирование и комплектация: мебель, оборудование и детали, которые поддерживают общую идею интерьера.</p></details><details><summary><span>03</span> Авторский надзор<i aria-hidden="true"></i></summary><p>Сопровождение реализации проекта и внимание к соответствию работ принятым архитектурным решениям.</p></details></div></div>
+</section>
+<section class="contact section-pad" id="contact" aria-labelledby="contactTitle"><p class="eyebrow" data-reveal><span class="section-index">03</span> Начало диалога</p><div class="contact-row" data-reveal><h2 id="contactTitle">У каждого пространства<br><em>есть своя история.</em><br>Начнём вашу?</h2><div class="contact-action"><a class="primary primary-dark" href="https://art-project.studio/contacts" target="_blank" rel="noopener"><span>Связаться со студией</span><i aria-hidden="true"></i></a><p>Контакты на официальном сайте Art-Project.<br>Откроются в новой вкладке.</p></div></div></section>
 </main>
-<footer><a href="#home" class="footer-name">ART PROJECT</a><p><b>Эскиз FORMA</b> · Концепция для обсуждения.<br>Не официальный сайт Art-Project. Изображения — из портфолио студии.</p></footer>
-<dialog id="contactDialog" aria-labelledby="dialogTitle"><button class="dialog-close" aria-label="Закрыть">×</button><p class="eyebrow">Обсудить проект</p><h2 id="dialogTitle">Начать с вашей задачи.</h2><p>В рабочей версии здесь можно разместить короткую форму обращения или контакты Art-Project.</p><p class="dialog-note">Это демонстрационный эскиз. Данные не собираются и не отправляются.</p><button class="primary" id="dialogDone"><span>Вернуться к эскизу</span></button></dialog>
-<script>
-const menu=document.querySelector('#navigation'), menuButton=document.querySelector('#menuButton'), dialog=document.querySelector('#contactDialog');
-function closeMenu(){menu.classList.remove('open');menuButton.setAttribute('aria-expanded','false')}
-menuButton.addEventListener('click',()=>{const open=menu.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open))});
-menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
-document.querySelectorAll('[data-contact]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();closeMenu();dialog.showModal()}));
-document.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());document.querySelector('#dialogDone').addEventListener('click',()=>dialog.close());
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
-if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-reveal');const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.fade-in').forEach(e=>obs.observe(e))}
-</script>
-<script src="intro.js?v=8"></script>
-</body>
-</html>
+<footer><a href="#home" class="footer-name">ART PROJECT</a><p><b>Концепция FORMA</b> · Эскиз для обсуждения.<br>Не официальный сайт Art-Project. Проекты и изображения принадлежат студии.</p><a class="text-link" href="#home">Наверх</a></footer>
+<script src="intro.js?v=9"></script><script src="motion.js?v=9"></script><script src="app.js?v=9"></script>
+</body></html>
+
+
